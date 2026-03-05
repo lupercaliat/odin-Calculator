@@ -1,0 +1,16 @@
+#calculator, #buttons,  #numButtons, #operatorButtons, .flexRow, button{
+    display: flex;
+    flex: auto;
+}
+
+#calculator, #numButtons, #operatorButtons {
+    flex-direction: column;
+}
+
+#calculator {
+    border: 1px solid black;
+    width: 400px;
+    height: 500px;
+    flex: auto;
+    
+}
